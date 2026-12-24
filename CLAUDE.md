@@ -20,6 +20,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - Links like `contact.html?interest=...&type=...` pre-fill the form. The values must exactly match the `<option>` text in `contact.html`.
 - The leak calculator's starting result is written in `index.html` and recalculated in `js/main.js`. Keep both in step.
 - Each page's title and description appear twice: in `<title>` / `meta description` and in the `og:` tags. Keep them the same.
+- Browsers keep `style.css` and `main.js` for 7 days. When you change either, update the `?v=` date on its link in all eight pages, or returning visitors see new pages with old styles.
 - Offer details (free review, 15 pages, 5 to 7 days, call lengths) repeat across pages. Search all pages when one changes.
 
 ## Design
