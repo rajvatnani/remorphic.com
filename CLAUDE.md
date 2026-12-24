@@ -8,16 +8,17 @@ Marketing site for Remorphic, a growth partner for Indian small businesses, base
 Plain HTML, CSS and a little JavaScript. There is no build step, framework or package manager. Do not add one unless asked.
 
 ## Files
-- `index.html`, `business-review.html`, `custozo.html`, `about.html`, `contact.html`: the five pages
+- `index.html`, `services.html` (Fix & Build), `who-we-help.html` (by business type), `business-review.html`, `custozo.html`, `guides.html`, `about.html`, `contact.html`: the eight pages
 - `css/style.css`: all styles, with colours and fonts as variables at the top
-- `js/main.js`: mobile menu, footer year, contact form
+- `js/main.js`: mobile menu, footer year, leak calculator, contact form
 - `assets/`: logo and favicon
 
 ## Easy to miss
-- The header, footer and floating WhatsApp button are copied into all five pages. Change one, change all five. Only `aria-current="page"` differs per page.
+- The header, footer and floating WhatsApp button are copied into all eight pages. Change one, change all eight. Only `aria-current="page"` differs per page.
 - The WhatsApp number is in `WHATSAPP_NUMBER` in `js/main.js` and also written directly into links and text on every page. Search for both `919993905565` and `99939 05565`.
 - The contact form has no server. It opens WhatsApp with the details filled in.
 - Links like `contact.html?interest=...&type=...` pre-fill the form. The values must exactly match the `<option>` text in `contact.html`.
+- The leak calculator's starting result is written in `index.html` and recalculated in `js/main.js`. Keep both in step.
 - Each page's title and description appear twice: in `<title>` / `meta description` and in the `og:` tags. Keep them the same.
 - Offer details (free review, 15 pages, 5 to 7 days, call lengths) repeat across pages. Search all pages when one changes.
 
@@ -25,7 +26,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - Use the existing variables: `--navy` #0A3075, `--orange` #F7701A, `--orange-text` for small orange text on light backgrounds, `--cream`, `--bg`.
 - Headings use Zalando Sans Expanded, body text uses DM Sans.
 - Reuse existing classes (`btn`, `card`, `grid`, `section`, `section-head`, `eyebrow`, `cta-band`) before writing new CSS.
-- Many visitors are on phones. The mobile layout starts at 860px.
+- Many visitors are on phones. The mobile layout starts at 860px; the menu button starts at 1080px because the full menu needs the room.
 
 ## Writing
 - Simple, direct English for busy shop, salon and clinic owners. Short sentences, no jargon.

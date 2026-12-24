@@ -4,6 +4,9 @@ Static website for Remorphic. Plain HTML, CSS and a little JavaScript. No build 
 
 ## Pages
 - `index.html` – Home
+- `services.html` – Services (Fix & Build)
+- `who-we-help.html` – Who We Help, by business type
+- `guides.html` – Free guides
 - `business-review.html` – Business Review
 - `custozo.html` – Custozo
 - `about.html` – About Us
@@ -11,11 +14,11 @@ Static website for Remorphic. Plain HTML, CSS and a little JavaScript. No build 
 
 ## Shared files
 - `css/style.css` – all styles. Brand colours are at the top (`--navy`, `--orange`).
-- `js/main.js` – mobile menu, footer year, contact form to WhatsApp. WhatsApp number is set at the top.
+- `js/main.js` – mobile menu, footer year, leak calculator, contact form to WhatsApp. WhatsApp number is set at the top.
 - `assets/logo.png` – logo (replace with the original high-resolution PNG, same file name).
 - `assets/favicon.svg` – browser tab icon.
 
-The header and footer are repeated in every page. If you change one, change it in all five.
+The header and footer are repeated in every page. If you change one, change it in all eight.
 
 ## Before going live
 - Replace `assets/logo.png` with the original logo file.
