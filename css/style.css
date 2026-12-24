@@ -204,6 +204,10 @@ section[id], article[id] { scroll-margin-top: 72px; }
 .calc-out p { color: #DCE4F7; }
 .calc-out .small { font-size: 14px; }
 
+.section-head.evidence { margin-top: 72px; }
+.card .source { font-size: 14px; }
+.evidence-note { text-align: center; margin-top: 18px; }
+
 /* Menu button, used until the full menu fits */
 @media (max-width: 1080px) {
   .nav-toggle { display: inline-flex; }
