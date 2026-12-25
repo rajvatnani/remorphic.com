@@ -3,7 +3,7 @@
 Instructions for Claude when working on the Remorphic website. This repo is public and its files may be served on the live site, so never put passwords, keys, client details or private notes in it, including in this file.
 
 ## What this is
-Site for Remorphic, based in Indore, which gives free technology help to Indian small business owners. The tone is helping, not selling. Its main goal is to get owners to tell us their problem on WhatsApp. Do not call Remorphic a charity or NGO, and do not add the owner's name or an introduction.
+Site for Remorphic, which gives free technology help to Indian small business owners. The tone is helping, not selling. Its main goal is to get owners to tell us their problem on WhatsApp. Do not call Remorphic a charity or NGO, and do not add the owner's name, an introduction or a city.
 
 Plain HTML, CSS and a little JavaScript. There is no build step, framework or package manager. Do not add one unless asked.
 
@@ -17,12 +17,12 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - `custozo.html` is kept, but no other page mentions or links to it, on purpose. Do not add it back unless asked. Its buttons open WhatsApp directly.
 - The header, footer and floating WhatsApp button are copied into all eight pages. Change one, change all eight. Only `aria-current="page"` differs per page.
 - The WhatsApp number is in `WHATSAPP_NUMBER` in `js/main.js` and also written directly into links and text on every page. Search for both `919993905565` and `99939 05565`.
-- The contact form has no server. It opens WhatsApp with the details filled in.
-- Links like `contact.html?interest=...&type=...` pre-fill the form. The values must exactly match the `<option>` text in `contact.html`.
+- The contact page has only name, mobile number and message. It has no server and opens WhatsApp with the details filled in. Do not add fields or mention any other form to fill.
+- Other buttons open WhatsApp directly with a message already typed.
 - The lost sales calculator is on `guides.html`. Its starting result is written there and recalculated in `js/main.js`. Keep both in step.
 - Each page's title and description appear twice: in `<title>` / `meta description` and in the `og:` tags. Keep them the same.
 - Browsers keep `style.css` and `main.js` for 7 days. When you change either, update the `?v=` date on its link in all eight pages, or returning visitors see new pages with old styles.
-- Offer details (free check-up, detailed report, 5 to 7 days, call lengths) repeat across pages. Search all pages when one changes.
+- Offer details (a short phone call, free, not to sell anything, free check-up, detailed report, 5 to 7 days) repeat across pages. Search all pages when one changes.
 
 ## Design
 - Use the existing variables: `--navy` #0A3075, `--orange` #F7701A, `--orange-text` for small orange text on light backgrounds, `--cream`, `--bg`.

@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Zalando+Sans+Expanded:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261225">
+<link rel="stylesheet" href="css/style.css?v=2026122514">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -32,61 +32,25 @@
 <main id="main">
 <section class="hero hero-small">
   <div class="container">
-    <h1>Tell us what makes your work <em>difficult</em></h1>
-    <p>Write it the way you would tell a friend. The call and the advice are free, and nobody will push you to buy anything.</p>
+    <h1>What makes your daily work <em>difficult?</em></h1>
+    <p>All we need from you is a short phone call. It's free, and it's not to sell you anything.</p>
   </div>
 </section>
 
 <section class="section">
-  <div class="container split" style="align-items:start">
-    <div class="card">
-      <h2 style="font-size:26px">Send us your details</h2>
-      <p>This opens WhatsApp with your message ready to send.</p>
-      <form class="form" id="contact-form" novalidate>
+  <div class="container">
+    <div class="card contact-card">
+      <form class="form" id="contact-form">
         <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="mobile">Mobile</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ ]{10,15}" required></div>
-        <div class="field"><label for="email">Email <span class="opt">(optional)</span></label><input id="email" name="email" type="email" autocomplete="email"></div>
-        <div class="field"><label for="business">Type of business <span class="opt">(optional)</span></label>
-          <select id="business" name="business">
-            <option value="">Choose one</option>
-            <option>Salon or parlour</option>
-            <option>Clinic</option>
-            <option>Shop or showroom</option>
-            <option>Coaching or classes</option>
-            <option>Fitness studio</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="field"><label for="interest">What can we help with?</label>
-          <select id="interest" name="interest" required>
-            <option>Help with a problem</option>
-            <option>Business Check-up</option>
-            <option>Help setting something up</option>
-            <option>General enquiry</option>
-          </select>
-        </div>
-        <div class="field"><label for="message">What problem would you like to solve? <span class="opt">(optional)</span></label><textarea id="message" name="message" rows="4" placeholder="Use your own words. It does not have to be something listed on this site."></textarea></div>
-        <button class="btn btn-navy" type="submit">Send on WhatsApp</button>
-        <p class="form-note">We reply within one working day. Your details are used only to respond to you.</p>
+        <div class="field"><label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ ]{10,15}" title="Please enter a 10-digit mobile number" required></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="What is the problem, and when can we call you?" required></textarea></div>
+        <button class="btn btn-orange" type="submit">Send on WhatsApp</button>
+        <p class="form-note">This opens WhatsApp with your message ready to send. Your details are used only to reply to you.</p>
       </form>
     </div>
-    <div class="card">
-      <h2 style="font-size:26px">Or reach us directly</h2>
-      <ul class="contact-list">
-        <li><span class="eyebrow">WhatsApp</span><br><a href="https://wa.me/919993905565">+91 99939 05565</a></li>
-        <li><span class="eyebrow">Call</span><br><a href="tel:+919993905565">+91 99939 05565</a></li>
-        <li><span class="eyebrow">Email</span><br><a href="mailto:hello@remorphic.com">hello@remorphic.com</a></li>
-        <li><span class="eyebrow">Based in</span><br>Indore, Madhya Pradesh</li>
-      </ul>
-    </div>
+    <p class="contact-direct">Or call or WhatsApp us on <a href="tel:+919993905565">+91 99939 05565</a></p>
   </div>
 </section>
-<section class="section section-white">
-  <div class="container">
-<div class="section-head"><span class="eyebrow">What happens next</span><h2>After you send the message</h2></div><div class="grid grid-auto-260"><div class="card card-line"><span class="step-num">1</span><h3>We reply</h3><p>Within one working day, on WhatsApp.</p></div><div class="card card-line"><span class="step-num">2</span><h3>You tell us more</h3><p>A short phone call to understand the problem. A full Business Check-up also needs a 10-minute form.</p></div><div class="card card-line"><span class="step-num">3</span><h3>You decide</h3><p>We share what can help. What you do with it is up to you.</p></div></div>
-  </div>
-</section>
-
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -115,10 +79,6 @@
           <li><a href="https://www.facebook.com/profile.php?id=61590000209198">Facebook</a></li>
         </ul>
       </div>
-      <div>
-        <h4>Based in</h4>
-        <p>Indore, Madhya Pradesh. Helping owners across India.</p>
-      </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; <span id="year">2026</span> Remorphic. All rights reserved.</span>
@@ -127,6 +87,6 @@
   </div>
 </footer>
 <a class="wa-float" href="https://wa.me/919993905565" aria-label="Chat with Remorphic on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/></svg></a>
-<script src="js/main.js?v=20261225"></script>
+<script src="js/main.js?v=2026122514"></script>
 </body>
 </html>
