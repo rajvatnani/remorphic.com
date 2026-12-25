@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Zalando+Sans+Expanded:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261224">
+<link rel="stylesheet" href="css/style.css?v=20261226">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,7 +24,7 @@
     </button>
     <nav aria-label="Main">
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="who-we-help.html">Who We Help</a></li><li><a href="business-review.html">Business Check-up</a></li><li><a href="custozo.html">Custozo</a></li><li><a href="guides.html" aria-current="page">Guides</a></li><li><a href="about.html">About Us</a></li><li><a class="btn btn-navy btn-small" href="contact.html">Contact</a></li>
+        <li><a href="index.html">Home</a></li><li><a href="services.html">How We Help</a></li><li><a href="who-we-help.html">Who We Help</a></li><li><a href="business-review.html">Business Check-up</a></li><li><a href="custozo.html">Custozo</a></li><li><a href="guides.html" aria-current="page">Guides</a></li><li><a href="about.html">About Us</a></li><li><a class="btn btn-navy btn-small" href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </div>
@@ -38,7 +38,7 @@
   </div>
 </section>
 
-<nav class="jump" aria-label="Guides"><div class="container"><a href="#old-customers">Old customers</a><a href="#enquiries">Enquiries</a><a href="#reviews">Google reviews</a><a href="#step-away">Stepping away</a></div></nav>
+<nav class="jump" aria-label="Guides"><div class="container"><a href="#old-customers">Old customers</a><a href="#enquiries">Enquiries</a><a href="#reviews">Google reviews</a><a href="#step-away">Stepping away</a><a href="#leak">Lost sales calculator</a></div></nav>
 <section class="section" id="old-customers">
   <div class="container">
 <div class="guide"><h2>Bring back customers who stopped coming</h2><p class="lead">The easiest sale is often to someone who already knows you.</p>
@@ -75,11 +75,40 @@
   </div>
 </section>
 
+<section class="section" id="leak">
+  <div class="container">
+<div class="section-head"><span class="eyebrow">Lost sales calculator</span><h2>How much are lost customers costing?</h2><p>Move the sliders to match your business. Your best guess is fine.</p></div><form class="calc" id="leak-form">
+  <div class="card calc-in">
+    <div class="field"><label for="bill">Average bill (₹) <output for="bill"></output></label><input id="bill" type="range" min="100" max="10000" step="100" value="500"></div>
+    <div class="field"><label for="lost">Regular customers who stopped coming <output for="lost"></output></label><input id="lost" type="range" min="0" max="200" step="5" value="30"></div>
+    <div class="field"><label for="visits">Times a year each one used to come <output for="visits"></output></label><input id="visits" type="range" min="1" max="24" step="1" value="6"></div>
+    <div class="field"><label for="enq">Enquiries a month nobody followed up <output for="enq"></output></label><input id="enq" type="range" min="0" max="100" step="5" value="20"></div>
+    <div class="field"><label for="buy">Out of 10 enquiries, how many usually buy <output for="buy"></output></label><input id="buy" type="range" min="0" max="10" step="1" value="3"></div>
+  </div>
+  <div class="calc-out">
+    <span>Possible sales lost in a year</span>
+    <strong id="leak-total" aria-live="polite">₹1,26,000</strong>
+    <p id="leak-old">Old customers: 30 × 6 visits × ₹500 = ₹90,000</p>
+    <p id="leak-enq">Enquiries: 20 × 3 out of 10 × 12 months × ₹500 = ₹36,000</p>
+    <a class="btn btn-orange" id="leak-link" href="https://wa.me/919993905565">Send this to us on WhatsApp</a>
+    <p class="small">The starting figures are only an example. This is a rough estimate of sales, not profit. You won't win back every customer.</p>
+  </div>
+</form>
+    <div class="section-head evidence"><span class="eyebrow">Why it matters</span><h2>Small habits, big difference</h2><p>This is not only our opinion. Here is what researchers found.</p></div>
+    <div class="grid grid-auto-300">
+      <div class="card card-line"><span class="price">17%</span><h3>higher productivity in one year</h3><p>Indian textile firms were taught better daily management, such as tracking problems and writing down routines. Productivity rose 17% in the first year.</p><a class="card-link source" href="https://doi.org/10.1093/qje/qjs044">Source: Bloom and others, Quarterly Journal of Economics, 2013</a></div>
+      <div class="card card-line"><span class="price">Nearly 7x</span><h3>more likely to have a real talk with a buyer</h3><p>Companies that replied to an online enquiry within an hour did far better than those that took even an hour longer.</p><a class="card-link source" href="https://scholarsarchive.byu.edu/facpub/9711">Source: Harvard Business Review, 2011</a></div>
+      <div class="card card-line"><span class="price">97%</span><h3>of people read reviews of local businesses</h3><p>Before they call you or walk in, most people have already read what others say.</p><a class="card-link source" href="https://www.brightlocal.com/research/local-consumer-review-survey/">Source: BrightLocal survey of US adults, 2026</a></div>
+    </div>
+    <p class="form-note evidence-note">These are other people's studies, not Remorphic results. The first covered large firms and the other two are not about Indian shops, so your numbers will differ.</p>
+  </div>
+</section>
+
 <section class="cta-band">
   <div class="container">
-    <h2>Want to know what to fix first?</h2>
-    <p>We will look at your whole business and rank it for you. Free for a limited time.</p>
-    <a class="btn btn-orange" href="contact.html?interest=Business%20Check-up">Get your free check-up</a>
+    <h2>Stuck on something else?</h2>
+    <p>Tell us in your own words. The call and the advice are free.</p>
+    <a class="btn btn-orange" href="https://wa.me/919993905565?text=Hi%20Remorphic%2C%20my%20problem%20is%3A%20">Tell us your problem</a>
   </div>
 </section>
 </main>
@@ -88,12 +117,12 @@
     <div class="footer-grid">
       <div>
         <a class="footer-logo" href="index.html"><img src="assets/logo.png" alt="Remorphic" width="156" height="30"></a>
-        <p>Your hard work deserves a business that grows. Let's find out what's holding it back.</p>
+        <p>Free technology help for small business owners. Tell us what makes your day difficult.</p>
       </div>
       <div>
         <h4>Pages</h4>
         <ul>
-          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html">How We Help</a></li>
           <li><a href="who-we-help.html">Who We Help</a></li>
           <li><a href="business-review.html">Business Check-up</a></li>
           <li><a href="custozo.html">Custozo</a></li>
@@ -113,7 +142,7 @@
       </div>
       <div>
         <h4>Based in</h4>
-        <p>Indore, Madhya Pradesh. Working with businesses across India.</p>
+        <p>Indore, Madhya Pradesh. Helping owners across India.</p>
       </div>
     </div>
     <div class="footer-bottom">
@@ -123,6 +152,6 @@
   </div>
 </footer>
 <a class="wa-float" href="https://wa.me/919993905565" aria-label="Chat with Remorphic on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/></svg></a>
-<script src="js/main.js?v=20261225"></script>
+<script src="js/main.js?v=20261226"></script>
 </body>
 </html>

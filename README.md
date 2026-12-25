@@ -4,7 +4,7 @@ Static website for Remorphic. Plain HTML, CSS and a little JavaScript. No build 
 
 ## Pages
 - `index.html` – Home
-- `services.html` – Services (Fix & Build)
+- `services.html` – How We Help
 - `who-we-help.html` – Who We Help, by business type
 - `guides.html` – Free guides
 - `business-review.html` – Business Check-up

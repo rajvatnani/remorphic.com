@@ -3,12 +3,12 @@
 Instructions for Claude when working on the Remorphic website. This repo is public and its files may be served on the live site, so never put passwords, keys, client details or private notes in it, including in this file.
 
 ## What this is
-Marketing site for Remorphic, a growth partner for Indian small businesses, based in Indore. Its main goal is to get owners to start a WhatsApp chat or ask for the free Business Check-up.
+Site for Remorphic, based in Indore, which gives free technology help to Indian small business owners. The tone is helping, not selling. Its main goal is to get owners to tell us their problem on WhatsApp. Do not call Remorphic a charity or NGO, and do not add the owner's name or an introduction.
 
 Plain HTML, CSS and a little JavaScript. There is no build step, framework or package manager. Do not add one unless asked.
 
 ## Files
-- `index.html`, `services.html` (Fix & Build), `who-we-help.html` (by business type), `business-review.html`, `custozo.html`, `guides.html`, `about.html`, `contact.html`: the eight pages
+- `index.html`, `services.html` ("How We Help" in the menu), `who-we-help.html` (by business type), `business-review.html`, `custozo.html`, `guides.html`, `about.html`, `contact.html`: the eight pages
 - `css/style.css`: all styles, with colours and fonts as variables at the top
 - `js/main.js`: mobile menu, footer year, leak calculator, contact form
 - `assets/`: logo and favicon
@@ -18,7 +18,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - The WhatsApp number is in `WHATSAPP_NUMBER` in `js/main.js` and also written directly into links and text on every page. Search for both `919993905565` and `99939 05565`.
 - The contact form has no server. It opens WhatsApp with the details filled in.
 - Links like `contact.html?interest=...&type=...` pre-fill the form. The values must exactly match the `<option>` text in `contact.html`.
-- The leak calculator's starting result is written in `index.html` and recalculated in `js/main.js`. Keep both in step.
+- The lost sales calculator is on `guides.html`. Its starting result is written there and recalculated in `js/main.js`. Keep both in step.
 - Each page's title and description appear twice: in `<title>` / `meta description` and in the `og:` tags. Keep them the same.
 - Browsers keep `style.css` and `main.js` for 7 days. When you change either, update the `?v=` date on its link in all eight pages, or returning visitors see new pages with old styles.
 - Offer details (free check-up, detailed report, 5 to 7 days, call lengths) repeat across pages. Search all pages when one changes.
@@ -35,7 +35,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - Do not use: revenue leak, customer journey, readiness, maturity score, roadmap, CRM, dashboard, SMB, intake, discovery call, walkthrough.
 - Talk about the owner's problem first, technology second. Show money in rupees.
 - Never invent client results, testimonials or numbers. Mark sample figures clearly as examples.
-- Business Check-up is "Free" for a limited time. Fix & Build is "Custom quote": do not show a starting price.
+- The call, advice, Business Check-up and guides are free. Do not add "limited time" or other pressure lines. Be open that paid tools or building work may have a cost, told to the owner first. Do not show a starting price.
 
 ## Checking a change
 1. Run `python3 -m http.server` in the repo and open the changed pages.
