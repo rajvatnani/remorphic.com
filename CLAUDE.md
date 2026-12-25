@@ -3,7 +3,7 @@
 Instructions for Claude when working on the Remorphic website. This repo is public and its files may be served on the live site, so never put passwords, keys, client details or private notes in it, including in this file.
 
 ## What this is
-Marketing site for Remorphic, a growth partner for Indian small businesses, based in Indore. Its main goal is to get owners to start a WhatsApp chat or ask for the free Business Review.
+Marketing site for Remorphic, a growth partner for Indian small businesses, based in Indore. Its main goal is to get owners to start a WhatsApp chat or ask for the free Business Check-up.
 
 Plain HTML, CSS and a little JavaScript. There is no build step, framework or package manager. Do not add one unless asked.
 
@@ -21,7 +21,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - The leak calculator's starting result is written in `index.html` and recalculated in `js/main.js`. Keep both in step.
 - Each page's title and description appear twice: in `<title>` / `meta description` and in the `og:` tags. Keep them the same.
 - Browsers keep `style.css` and `main.js` for 7 days. When you change either, update the `?v=` date on its link in all eight pages, or returning visitors see new pages with old styles.
-- Offer details (free review, 15 pages, 5 to 7 days, call lengths) repeat across pages. Search all pages when one changes.
+- Offer details (free check-up, 15 pages, 5 to 7 days, call lengths) repeat across pages. Search all pages when one changes.
 
 ## Design
 - Use the existing variables: `--navy` #0A3075, `--orange` #F7701A, `--orange-text` for small orange text on light backgrounds, `--cream`, `--bg`.
@@ -31,9 +31,11 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 
 ## Writing
 - Simple, direct English for busy shop, salon and clinic owners. Short sentences, no jargon.
+- The free offer is called "Business Check-up" on the site. The page file is still `business-review.html` so old links keep working.
+- Do not use: revenue leak, customer journey, readiness, maturity score, roadmap, CRM, dashboard, SMB, intake, discovery call, walkthrough.
 - Talk about the owner's problem first, technology second. Show money in rupees.
 - Never invent client results, testimonials or numbers. Mark sample figures clearly as examples.
-- Business Review is "Free" for a limited time. Fix & Build is "Custom quote": do not show a starting price.
+- Business Check-up is "Free" for a limited time. Fix & Build is "Custom quote": do not show a starting price.
 
 ## Checking a change
 1. Run `python3 -m http.server` in the repo and open the changed pages.
@@ -46,5 +48,5 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 
 ## Still to do
 - Replace `assets/logo.png` (375 x 72) with the original high-resolution logo, same file name.
-- Check the Business Review sections match what the report really contains.
+- Check the Business Check-up sections match what the report really contains.
 - Add real client results to the home page once available.

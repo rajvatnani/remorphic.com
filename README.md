@@ -7,7 +7,7 @@ Static website for Remorphic. Plain HTML, CSS and a little JavaScript. No build 
 - `services.html` – Services (Fix & Build)
 - `who-we-help.html` – Who We Help, by business type
 - `guides.html` – Free guides
-- `business-review.html` – Business Review
+- `business-review.html` – Business Check-up
 - `custozo.html` – Custozo
 - `about.html` – About Us
 - `contact.html` – Contact (form opens WhatsApp with the details filled in)
@@ -22,7 +22,7 @@ The header and footer are repeated in every page. If you change one, change it i
 
 ## Before going live
 - Replace `assets/logo.png` with the original logo file.
-- Check the Business Review sections match what the report really contains.
+- Check the Business Check-up sections match what the report really contains.
 - Add real client results to the home page once you have them. Do not add sample numbers.
 
 ## Hosting

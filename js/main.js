@@ -35,8 +35,8 @@
       document.getElementById("leak-old").textContent = oldText;
       document.getElementById("leak-enq").textContent = enqText;
       document.getElementById("leak-link").href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(
-        ["Hi Remorphic, I used the leak calculator on your website.", oldText, enqText,
-          "Possible sales lost in a year: " + rupees(old + enquiries), "I'd like a free Business Review."].join("\n"));
+        ["Hi Remorphic, I used the lost sales calculator on your website.", oldText, enqText,
+          "Possible sales lost in a year: " + rupees(old + enquiries), "I'd like a free Business Check-up."].join("\n"));
     };
     leak.addEventListener("input", updateLeak);
     leak.addEventListener("submit", function (e) { e.preventDefault(); });
