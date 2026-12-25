@@ -14,6 +14,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - `assets/`: logo and favicon
 
 ## Easy to miss
+- `custozo.html` is kept but left out of the header and footer menus on purpose. Do not add it back unless asked.
 - The header, footer and floating WhatsApp button are copied into all eight pages. Change one, change all eight. Only `aria-current="page"` differs per page.
 - The WhatsApp number is in `WHATSAPP_NUMBER` in `js/main.js` and also written directly into links and text on every page. Search for both `919993905565` and `99939 05565`.
 - The contact form has no server. It opens WhatsApp with the details filled in.
