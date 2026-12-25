@@ -210,6 +210,14 @@ section[id], article[id] { scroll-margin-top: 72px; }
 .card .source { font-size: 14px; }
 .evidence-note { text-align: center; margin-top: 18px; }
 
+/* Wider content on big screens. Text blocks keep their own narrower width. */
+@media (min-width: 1200px) {
+  .container, .hero-home .container { max-width: 1360px; }
+  .hero:not(.hero-home) .container { max-width: 860px; }
+  .cta-band .container { max-width: 760px; }
+  .grid-auto-190, .grid-auto-300 { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+}
+
 /* Menu button, used until the full menu fits */
 @media (max-width: 1080px) {
   .nav-toggle { display: inline-flex; }

@@ -28,6 +28,7 @@ Plain HTML, CSS and a little JavaScript. There is no build step, framework or pa
 - Use the existing variables: `--navy` #0A3075, `--orange` #F7701A, `--orange-text` for small orange text on light backgrounds, `--cream`, `--bg`.
 - Headings use Zalando Sans Expanded, body text uses DM Sans.
 - Reuse existing classes (`btn`, `card`, `grid`, `section`, `section-head`, `eyebrow`, `cta-band`) before writing new CSS.
+- Content is up to 1360px wide on big screens, but paragraphs and headings keep a narrower width so they stay easy to read.
 - Many visitors are on phones. The mobile layout starts at 860px; the menu button starts at 1080px because the full menu needs the room.
 
 ## Writing
